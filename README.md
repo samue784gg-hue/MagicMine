@@ -1,0 +1,2 @@
+# MagicMine
+Minecraft Magic Wars
